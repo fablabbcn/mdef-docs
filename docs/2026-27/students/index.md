@@ -51,10 +51,10 @@ students:
 
 # Students
 
-<!-- Uncomment this title once there are Year 1 student websites to include. -->
+<!-- Uncomment these lines once there are Year 1 student websites to include. -->
 <!-- ## Year 1 -->
 
-{{ insert_students(year=1) }} 
+<!-- {{ insert_students(year=1) }}  -->
 
 ## Year 2
 
